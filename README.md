@@ -2,7 +2,7 @@
 
 Personal website for Ronil Dubal
 
-https://www.ronildubal.com
+https://ronildubal.com/
 
 A single static page: name, title, short bio, and links to GitHub and LinkedIn.
 
