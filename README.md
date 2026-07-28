@@ -2,6 +2,8 @@
 
 Personal website for Ronil Dubal
 
+https://www.ronildubal.com
+
 A single static page: name, title, short bio, and links to GitHub and LinkedIn.
 
 Built with Next.js (App Router), TypeScript, and Tailwind CSS v4.
